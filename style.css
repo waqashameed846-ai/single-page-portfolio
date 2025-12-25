@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body{
+    margin: 3px;
+    padding: 5px;
+    background: white;
+    box-sizing: border-box;
+}
+header nav{
+    color: white;
+    display: flex;
+    margin: 5px;
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+header nav h1{
+    font-size: 3rem;
+    color:black;
+    margin: 2px;
+    padding: 2px;
+}
+header nav ul li{
+    list-style: none;
+    display: inline;
+}
+header nav ul li a{
+      color:black;
+      padding: 10px;
+      margin: 5px;
+      text-decoration: none;
+}
+header nav ul li a:hover{
+    border: 1px solid black;
+    font-size: 1.1rem;
+}
+.section-1{
+    height: 5%;
+    margin: 5px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+.section-1 .left{
+    background-color: white;
+    padding: 5px;
+    margin-top: 50px;
+    margin-left: 100px;
+}
+.section-1 .left h1{
+    font-size: 3rem;
+}
+.section-1 .left h1 span{
+    font-size: 2rem;
+}
+
+.section-1 .left button{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    margin-top: 15px;
+    margin-left: 10px;
+    border-radius: 5px;
+}
+.section-1 .left button:hover{
+    background-color:white;
+    color: black;
+    cursor: pointer;    
+}
+
+.section-1 .right img{
+    max-width: 100%;
+    max-height: 50%;
+    border-radius: 50%;
+    margin-top: 50px;
+    margin-left: 350px;
+}
+.about{
+    margin-top: 15%;
+}
+.about h2{
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+.about p{
+    letter-spacing: 1px;
+    line-height: normal;
+}
+
+
+#services {
+  padding: 50px 20px;
+  background: white;
+  text-align: center;
+}
+
+#services h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.services-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 280px;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+}
+
+.service-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.service-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+#contact {
+  padding: 50px 20px;
+  background: white;
+  text-align: center;
+}
+
+#contact h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.contact-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #a2a0a0;
+  border-radius: 5px;
+  font-size: 0.95rem;
+}
+
+.contact-form button {
+  background: black;
+  color: #fff;
+  border: 2px solid black;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: white;
+  color: black;
+  cursor: pointer;
+}
+
+.contact-info {
+  max-width: 250px;
+  text-align: left;
+}
+
+.contact-info h3 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.contact-info p {
+  padding: 10px;  
+  margin: 15px ;
+  color: #333;
+}
+
+
+/* Footer Section */
+footer {
+  background:white;
+  color: black;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.footer-about,
+.footer-links,
+.footer-social {
+  max-width: 250px;
+}
+
+.footer-about h3,
+.footer-links h3,
+.footer-social h3 {
+  margin-bottom: 15px;
+  color: black;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin: 8px 0;
+}
+
+.footer-links a,
+.footer-social a {
+  text-decoration: none;
+  color: black;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-social a:hover {
+  color: #bdbec0;
+}
+
+copyright {
+  font-size: 0.9rem;
+  color: #aaa;
+}
